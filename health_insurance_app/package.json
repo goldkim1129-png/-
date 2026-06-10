@@ -1,0 +1,9 @@
+{
+  "name": "health-insurance-app",
+  "version": "1.0.0",
+  "description": "국민건강보험 연말정산 현황 조회 프로그램",
+  "main": "index.html",
+  "dependencies": {
+    "firebase-admin": "^11.11.1"
+  }
+}

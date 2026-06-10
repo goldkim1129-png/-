@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>국민건강보험 연말정산 현황 조회</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>건강보험 연말정산 현황 조회</h1>
+    
+    <div class="input-group">
+      <label for="empId">직번 (Employee ID)</label>
+      <input type="text" id="empId" placeholder="직번을 입력하세요 (예: 12345)" autocomplete="off">
+    </div>
+    
+    <div class="input-group">
+      <label for="empName">성명 (Name)</label>
+      <input type="text" id="empName" placeholder="성명을 입력하세요" autocomplete="off">
+    </div>
+    
+    <button class="btn" id="searchBtn">조회하기</button>
+    <div id="errorMsg" class="error-msg"></div>
+
+    <div class="result-card" id="resultCard">
+      <div class="result-header">
+        <h2 id="resName">홍길동</h2>
+        <div style="color: var(--text-light); font-size: 0.9rem; margin-top: 0.25rem;" id="resDept">소속부서</div>
+      </div>
+      
+      <div class="result-row">
+        <span class="label-text">환급액</span>
+        <span class="value-text" id="resRefund" style="color: #2563eb;">0원</span>
+      </div>
+      <div class="result-row">
+        <span class="label-text">징수액</span>
+        <span class="value-text" id="resCollect" style="color: #dc2626;">0원</span>
+      </div>
+      
+      <div style="margin-top: 1.5rem;">
+        <span class="label-text" style="display: block; margin-bottom: 0.5rem; font-size: 0.9rem;">월별 징수액 공제내역</span>
+        <div class="monthly-deductions" id="monthlyDeductions">
+          <!-- Monthly items will be injected here via JS -->
+        </div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="admin.html">관리자 페이지로 이동 (담당자용)</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

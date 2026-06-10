@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>건강보험 연말정산 - 데이터 업로드 (관리자용)</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- SheetJS for Excel Parsing -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>데이터 업로드 (담당자용)</h1>
+    
+    <div style="background: rgba(255,255,255,0.6); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; font-size: 0.9rem; color: #4b5563;">
+      <strong>안내:</strong> 엑셀 파일(.xlsx, .xls)을 업로드해주세요.<br>
+      필수 포함 항목: 직번, 성명, 소속, 환급액, 징수액, 1월~12월 공제내역
+    </div>
+
+    <div class="input-group">
+      <label for="excelFile">엑셀 파일 선택</label>
+      <input type="file" id="excelFile" accept=".xlsx, .xls">
+    </div>
+
+    <div class="input-group">
+      <label for="adminPwd">관리자 비밀번호</label>
+      <input type="password" id="adminPwd" placeholder="비밀번호를 입력하세요" autocomplete="off" style="width: 100%; padding: 0.75rem 1rem; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; box-sizing: border-box; transition: all 0.3s ease; background: rgba(255,255,255,0.8);">
+    </div>
+    
+    <button class="btn" id="uploadBtn">데이터 업데이트</button>
+    
+    <div id="statusMsg" style="margin-top: 1rem; font-weight: 500; text-align: center;"></div>
+
+    <div class="links">
+      <a href="index.html">사용자 조회 페이지로 이동</a>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
